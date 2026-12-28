@@ -1,0 +1,13 @@
+# Local secrets and student data
+settings.txt
+secret.key
+smartia.db
+smartia.db-shm
+smartia.db-wal
+uploads/*
+!uploads/.gitkeep
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
