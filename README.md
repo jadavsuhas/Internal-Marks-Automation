@@ -14,7 +14,7 @@ The first launch prints the HOD username and a generated password in the termina
 
 ## Booklet evaluation
 
-Provide the question paper, booklet pages (PDF, images, or video), and either answer key/keywords or up to five college/VTU notes. Notes and booklet materials are sent to Google Gemini when evaluation runs. Faculty should review all marks before approval.
+Provide the question paper, booklet pages (PDF, images, or video), and either answer key/keywords or up to five college/VTU notes. Notes and booklet materials are sent to Google Gemini when evaluation runs. The evaluator preserves question labels such as 1a, 1b, and 1c and shows each question maximum and awarded mark separately. Each booklet is attached to its selected assessment, such as IA-1 or IA-2, and the approved student view keeps those assessment breakdowns separate. Faculty should review all marks before approval.
 
 The default model is `gemini-3.8-flash`; `gemini-3.5-flash-lite` is used as a fallback for temporary 503 overloads. Both can be changed in `settings.txt`.
 
