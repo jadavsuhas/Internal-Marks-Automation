@@ -20,4 +20,8 @@ The default model is `gemini-3.8-flash`; `gemini-3.5-flash-lite` is used as a fa
 
 Video input accepts MP4, WebM, MOV, AVI, MKV, or M4V. The app samples up to 36 frames at roughly one frame per second. Keep videos within 3 minutes and hold each page clearly in view.
 
+## Front-sheet scan records
+
+From Overview, choose **Scan** for a subject and upload one or more front-sheet PDFs or image files. A multi-page PDF can create one record for each front sheet detected. Extracted identity/course fields and question-wise CO/maximum/obtained/weighted marks are stored in the local database. Open **Records & Excel** to review saved records and export the subject workbook.
+
 `sample_sepm_handwritten_booklet.pdf` is a fictional sample booklet for testing. Local settings, uploaded files, database, virtual environment, and secret key are excluded from Git.
